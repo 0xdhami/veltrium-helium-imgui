@@ -2,9 +2,9 @@
 
 Helium is a standalone Windows UI demo built with C++17, Dear ImGui and Direct3D 11. A shader animates the silk background and diffuses the cursor trail through glass panels. Choose two colors in the sidebar or cycle through nine palettes.
 
-[**Watch the preview**](docs/helium-preview.mp4) · 11 seconds · 60 FPS · MP4
+![Helium demo showing animated silk, cursor trails, dropdowns and palette changes](docs/helium-preview.webp)
 
-[![Helium in violet with the animated silk background and two columns of settings](docs/helium.png)](docs/helium-preview.mp4)
+[Download the 60 FPS video](https://github.com/0xdhami/veltrium-helium-imgui/raw/refs/heads/main/docs/helium-preview.mp4) · [Full-resolution screenshot](docs/helium.png)
 
 The controls demonstrate local UI interactions. Settings last for the current session. The social buttons have no configured links.
 
